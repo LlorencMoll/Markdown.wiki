@@ -16,7 +16,6 @@ Charmeleon es un gran lagarto bípedo que posee como característica general una
 
 ### Evolución
 
-### Evolución
 
 [![Cargando Charmander](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmander2.jpg)]( https://github.com/LlorencMoll/Markdown/wiki/Charmander)
  **Nivel 16** [![Cargando Charmander](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmeleon2.jpg)](https://github.com/LlorencMoll/Markdown/wiki/Charmeleon)
