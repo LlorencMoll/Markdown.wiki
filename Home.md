@@ -1,3 +1,5 @@
 ## Charmander
 
 Charmander es un Pokémon de tipo fuego introducido en la primera generación. Es uno de los Pokémon iniciales que pueden elegir los entrenadores que empiezan su aventura en la región Kanto, junto a Bulbasaur y Squirtle.
+
+![Cargando Charmander]()
