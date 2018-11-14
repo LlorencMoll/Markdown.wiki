@@ -17,4 +17,8 @@ Charmander es un pequeño lagarto bípedo. Sus características de fuego son res
 
 Charmander no muere necesariamente si cae al agua, pero permanecer en ella por más de unos minutos puede ser fatal. En la lluvia no le pasan grandes cambios ni se debilita, pero las gotas de agua que caen en él provocan vapor y poco a poco van apagando su llama.
 
+### Evolución
+
+
+
 
