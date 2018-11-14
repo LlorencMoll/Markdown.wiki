@@ -4,9 +4,8 @@ Charmander es un Pokémon de tipo fuego introducido en la primera generación. E
 
 ![Cargando Charmander](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmander.png)
 
-|        Charmander #004       |
-|------------------------------|
+
 |    Tipo      |![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Tipo_fuego.gif)|
-|   Peso       |  8.5 Kg       |
+|   Peso       |  8.5 Kg                                                                                       |
 
 
