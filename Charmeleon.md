@@ -1,7 +1,7 @@
 ## Charmeleon
 Charmeleon es un Pokémon de tipo fuego introducido en la primera generación. Es la evolución de Charmander, uno de los Pokémon iniciales de los entrenadores que comienzan su aventura en la región de Kanto.
 
-![Cargando Charmander]()
+![Cargando Charmeleon](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmeleon.png)
 
 | Tabla        |                                                                                               |
 |--------------|:---------------------------------------------------------------------------------------------:|
