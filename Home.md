@@ -19,7 +19,7 @@ Charmander no muere necesariamente si cae al agua, pero permanecer en ella por m
 
 ### Evolución
 
-|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Tipo_fuego.gif)|Nivel 16|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Tipo_fuego.gif)|Nivel 36|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Tipo_fuego.gif)|
+|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmander.png)|Nivel 16|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmander.png)|Nivel 36|![Cargando tipo](https://github.com/LlorencMoll/Markdown/blob/master/Wikisource/Charmander.png)|
 
 
 
